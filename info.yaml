@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Dual Clock Asynchronous FIFO"      # Project title
-  author:       "Siva Santhosh, Manjunath , Kiran, Gurukiran, Eleena Mohapatra , RV College of Engineering"      # Your name
+  author:       "Siva Santhosh, Manjunath , Kiran, Gurukiran, Eleena Mohapatra , RV College of Engineering "      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Four-entry eight-bit asynchronous FIFO with Gray pointers"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog,
