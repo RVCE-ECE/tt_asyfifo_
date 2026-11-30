@@ -1,15 +1,13 @@
-precheck_results/
-verilog/includes/rom_tile.vmem
-venv/
-sta.log
-
-datasheet.md
-datasheet.pdf
-shuttle_index.json
-shuttle_index.md
-
-# Auto generated foundry submission folder:
-foundry_submission/
-
-# pip-compile
-*.egg-info
+.DS_Store
+.idea
+*.vcd
+*.fst
+*.fst.hier
+runs
+tt_submission
+src/user_config.json
+src/config_merged.json
+test/sim_build
+test/__pycache__/
+test/results.xml
+test/gate_level_netlist.v
